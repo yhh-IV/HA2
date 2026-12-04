@@ -4,8 +4,7 @@ Network model for the paper "Robust Advisory Autonomy for Traffic Optimization v
 Adversarial Reinforcement Learning".
 
 This repository contains the network only (graph encoder, inter-agent autoregressive advisory
-decoder, value head and hierarchical adversary). Simulators, environment wrappers and training
-scripts are not included.
+decoder, value head and hierarchical adversary).
 
 ## Simulators
 
